@@ -66,7 +66,7 @@ The solution was designed around two primary AWS Well-Architected Framework pill
 
 The goal of this project was to create a production-style AWS environment that demonstrates practical cloud engineering skills.
 
-The primary objectes were:
+The primary objectives were:
 
 | Objective | Implementation |
 |-----------|----------------|
