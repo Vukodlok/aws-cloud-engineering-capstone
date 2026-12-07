@@ -175,7 +175,7 @@ aws-cloud-engineering-capstone/
 |-----------|---------|
 | `.github/workflows` | Stores GitHub Actions automation workflows |
 | `diagrams` | Contains architecture and network topology diagrams |
-| `docs` | Contains project documentation and design materials |
+| `documentation` | Contains project documentation and design materials |
 | `screenshots` | Provides AWS console evidence of deployed resources |
 | `terraform/modules` | Contains reusable infrastructure components |
 | `terraform/environments` | Stores environment-specific Terraform configurations |
